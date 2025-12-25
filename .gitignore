@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+
+# Config (user-specific)
+config.json
+
+# Build artifacts (if rebuilding)
+build/
+
+# IDE
+.vscode/
+.idea/
